@@ -46,7 +46,7 @@ export const anomalies: Anomaly[] = [
     },
 
     {
-        id: "AN_005",
+        id: "AN-005",
         title: "GhostBaby",
         description: "person in photographs before their birth",
         category: "Temporal",
@@ -65,5 +65,11 @@ export const investigations: Investigation[] = [
         status: "In Progress"
     },
 
-    
+    {
+        id: "INV-002",
+        anomalyId: "AN-002",
+        title: "Voices of Suicide",
+        status: "Open"
+    }
+    ,
 ]
