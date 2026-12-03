@@ -24,8 +24,8 @@ export default function RootLayout({ children }: {children: React.ReactNode}){
       <body className = {`${geistSans.variable} ${geistMono.variable} antialiased`}>
         <div className ="flex min-h-screen">
           <Sidebar />
+          <div className="flex-1">{children}</div> 
         </div>
-        <div className="flex-1">{children}</div>
       </body>
     </html>
   )
