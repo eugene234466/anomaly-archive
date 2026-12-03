@@ -72,5 +72,10 @@ export const investigations: Investigation[] = [
         status: "Open"
     },
     
-    
+    {
+        id: "INV-003",
+        anomalyId: "AN-003",
+        title: "The Darlington Family Disappearance",
+        status: "Closed"
+    }
 ]
