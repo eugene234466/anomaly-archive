@@ -39,7 +39,7 @@ export const anomalies: Anomaly[] = [
         title: "Future Echo",
         description: "A radio transmitting tomorrow's news",
         category: "Informational",
-        threatLevel: "High",
+        threatLevel: "Critical",
         containmentStatus: "Contained",
         securityClass: "Top Secret",
         discoveredAt: "1860-06-04"
