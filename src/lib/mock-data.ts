@@ -1,0 +1,69 @@
+import type { Anomaly, Investigation } from "@/types";
+
+export const anomalies: Anomaly[] = [
+    {
+        id: "AN-001",
+        title: "The Midnight Staircase",
+        description: "A staircase that gains one step every midnight",
+        category: "Spatial",
+        threatLevel: "Moderate",
+        containmentStatus: "Under Observation",
+        securityClass: "Confidential",
+        discoveredAt: "1987-03-14"
+    },
+
+    {
+        id: "AN-002",
+        title: "The Whispering Walls",
+        description: "Walls that whisper secrets of the past",
+        category: "Temporal",
+        threatLevel: "Low",
+        containmentStatus: "Contained",
+        securityClass: " Restricted",
+        discoveredAt: "1995-11-20"
+    },
+
+    {
+        id: "AN-003",
+        title: "The Vanishing Point",
+        description: "A location where objects disappear without a trace",
+        category: "Spatial",
+        threatLevel: "High",
+        containmentStatus: "Under Observation",
+        securityClass: "Secret",
+        discoveredAt: "2001-07-04"
+    },
+
+    {
+        id: "AN-004",
+        title: "Future Echo",
+        description: "A radio transmitting tomorrow's news",
+        category: "Informational",
+        threatLevel: "High",
+        containmentStatus: "Contained",
+        securityClass: "Top Secret",
+        discoveredAt: "1860-06-04"
+    },
+
+    {
+        id: "AN_005",
+        title: "GhostBaby",
+        description: "person in photographs before their birth",
+        category: "Temporal",
+        threatLevel: "Critical",
+        containmentStatus: "Breached",
+        securityClass: "Top Secret",
+        discoveredAt: "1456-12-20"
+    }
+]
+
+export const investigations: Investigation[] = [
+    {
+        id: "INV-001",
+        anomalyId: "AN-001",
+        title: "The Mysterious Staircase Disappearance",
+        status: "In Progress"
+    },
+
+    
+]
