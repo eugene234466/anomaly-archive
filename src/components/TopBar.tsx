@@ -33,7 +33,7 @@ export default function TopBar({ onMenuClick }: { onMenuClick: () => void }) {
             <div className="flex items-center gap-4 text-xs">
 
                 <div className="hidden items-center gap-2 sm:flex">
-                    <span className="h-2 w-2 animated-pulse rounded-full bg-alert amber"></span>
+                    <span className="h-2 w-2 animate-pulse rounded-full bg-alert amber"></span>
                     <span className="uppercase tracking-widest text-muted">Archive Online</span>
                 </div>
 

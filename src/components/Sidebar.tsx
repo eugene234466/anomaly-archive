@@ -42,7 +42,7 @@ export default function Sidebar({ open, onClose }: { open: boolean, onClose: () 
   return (
     <>
       {open && (
-        <div onClick={onClose} className='fixed inset-0 z-30 bg-black/60 mdd:hidden' />
+        <div onClick={onClose} className="fixed inset-0 z-30 bg-black/60 md:hidden" />
       )}
       <aside
         className={
@@ -51,7 +51,7 @@ export default function Sidebar({ open, onClose }: { open: boolean, onClose: () 
         }
       >
         <div className="border-b border-charcoal-800 p-5">
-          <p className="text-x5 uppercase tracking-widest text-alert-red">Classified</p>
+          <p className="text-xs uppercase tracking-widest text-alert-red">Classified</p>
           <h1 className="text-lg font-semibold">The Anomaly Archive</h1>
         </div>
         <nav className="flex-1 space-y-1 p-3">
@@ -65,7 +65,7 @@ export default function Sidebar({ open, onClose }: { open: boolean, onClose: () 
                 href={item.href}
                 onClick={onClose}
                 className={"flex items-center gap-3 rounded px-3 py-2 text-sm transition-colors"
-                  + (isActive ? " bg-charcoal-900 text-alert-amber" : " text-muted hover: bg-charcoal-900 hover:text-ink")}>
+                  + (isActive ? " bg-charcoal-900 text-alert-amber" : " text-muted hover:bg-charcoal-900 hover:text-ink")}>
                 <Icon size={18} />
                 {item.label}
               </Link>
