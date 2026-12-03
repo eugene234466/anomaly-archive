@@ -70,6 +70,7 @@ export const investigations: Investigation[] = [
         anomalyId: "AN-002",
         title: "Voices of Suicide",
         status: "Open"
-    }
-    ,
+    },
+    
+    
 ]
