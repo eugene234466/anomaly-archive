@@ -1,9 +1,9 @@
 "use client";
 
 import {  useState, useEffect } from "react";
-import { Search, ShieldCheck } from "lucide-react";
+import { Search, ShieldCheck, Menu} from "lucide-react";
 
-export default function TopBar() {
+export default function TopBar({ onMenuClick }: { onMenuClick: () => void }) {
    const [time, setTime] = useState<string | null>(null)
 
    useEffect(() => {
@@ -18,6 +18,9 @@ export default function TopBar() {
 
    return(
         <header className="flex h-14 items-center justify-between gap-4 border-b border-charcoal-800 bg-navy-800 px-4">
+            <button onClick={onMenuClick} aria-label="Open Navigation Menu" className="rounded p-1.5 text-muted hover:bg-charcoal-900 hover:text-ink md:hidden">
+                <Menu size={20} />
+            </button>
             <div className="flex w-full max-w-md items-center gap-2 rounded border border-charcoal-800 bg-charcoal-900 px-3 py-1.5">
                 <Search size={16} className="text-muted" />
                 <input 
