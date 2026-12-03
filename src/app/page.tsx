@@ -1,22 +1,38 @@
-import { Database, FileSearch, ShieldAlert, Lock } from "lucide-react"
-import StatCard  from "@/components/StatCard";
+import { Database, FileSearch, ShieldAlert, Lock } from "lucide-react";
+import StatCard from "@/components/StatCard";
 import { getDashboardStats } from "@/lib/stats";
 
-
-
-export default function Home(){
+export default function Home() {
   const stats = getDashboardStats();
-  
-  return(
-    <main className="min-h-screen p-8">
-      <h1 className="text-sm uppercase tracking-widest text-muted">
-        The Anomaly Archive
-      </h1>
-      <div className="mt-6 rounded border border-charcoal-800 bg-charcoal-900 p-4">
-        <p className="text-alert-amber">
-          STATUS: OPERATIONAL
-        </p>
+
+  return (
+    <div className="p-6">
+      <h1 className="text-sm uppercase tracking-widest text-muted">Dashboard</h1>
+
+      <div className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
+        <StatCard
+          label="Registered Anomalies"
+          value={stats.total}
+          icon={Database}
+        />
+        <StatCard
+          label="Active Investigations"
+          value={stats.activeInvestigations}
+          icon={FileSearch}
+          tone="warning"
+        />
+        <StatCard
+          label="Critical Threats"
+          value={stats.criticalThreats}
+          icon={ShieldAlert}
+          tone="danger"
+        />
+        <StatCard
+          label="Contained"
+          value={stats.contained}
+          icon={Lock}
+        />
       </div>
-    </main> 
-  )
+    </div>
+  );
 }
