@@ -48,7 +48,7 @@ export const anomalies: Anomaly[] = [
     {
         id: "AN-005",
         title: "GhostBaby",
-        description: "person in photographs before their birth",
+        description: "person in photographs before their birth, captures whole growth",
         category: "Temporal",
         threatLevel: "Critical",
         containmentStatus: "Breached",
