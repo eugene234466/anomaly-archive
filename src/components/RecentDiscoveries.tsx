@@ -25,6 +25,10 @@ export default function RecentDiscoveries({ items }: {items: Anomaly[] }){
                                 <td className="px-4 py-3">
                                     <Badge label={anomaly.threatLevel} className={threatStyles[anomaly.threatLevel]} />
                                 </td>
+                                <td className="px-4 py-3">
+                                    <Badge label={anomaly.containmentStatus} className={statusStyles[anomaly.containmentStatus]} />
+                                </td>
+                                <td className="whitespace-nowrap px-4 py-3 font-mono text-muted">{anomaly.discoveredAt}</td>
                             </tr>
                         ))}
                     </tbody>
