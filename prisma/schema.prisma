@@ -11,3 +11,27 @@ generator client {
 datasource db {
   provider = "sqlite"
 }
+
+model Anomaly {
+  id                String          @id
+  title             String
+  description       String
+  category          String
+  threatLevel       String
+  containmentStatus String
+  securityClass     String
+  discoveredAt      String
+  createdAt         DateTime        @default(now())
+  updatedAt         DateTime        @updatedAt
+  investigations    Investigation[]
+}
+
+
+model Investigation {
+  id        String   @id
+  title     String
+  status    String
+  createdAt DateTime @default(now())
+  anomalyId String
+  anomaly   Anomaly  @relation(fields: [anomalyId], references: [id], onDelete: Cascade)
+}
