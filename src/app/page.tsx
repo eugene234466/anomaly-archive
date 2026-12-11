@@ -1,7 +1,7 @@
 import { Database, FileSearch, ShieldAlert, Lock } from "lucide-react";
 import StatCard from "@/components/StatCard";
 import { getDashboardStats, getRecentAnomalies } from "@/lib/stats";
-import { RecentDiscoveries } from "@/components/RecentDiscoveries"
+import RecentDiscoveries from "@/components/RecentDiscoveries";
 
 export default function Home() {
   const stats = getDashboardStats();
