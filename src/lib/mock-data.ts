@@ -1,4 +1,4 @@
-import type { Anomaly, Investigation } from "@/types";
+import type { Anomaly, Investigation, SystemIndicator } from "@/types";
 
 export const anomalies: Anomaly[] = [
     {
@@ -85,4 +85,14 @@ export const investigations: Investigation[] = [
         title: "Weird terrorist attacks",
         status: "Open"
     }
+]
+
+export const systemIndicators: SystemIndicator[] = [
+    { id: "archive", label: "Archive Status", value: "OPERATIONAL", state: "nominal" },
+    { id: "grid", label: "Containment Grid", value: "ONLINE", state: "nominal" },
+    { id: "encryption", label: "Encryption", value: "AES-256", state: "nominal" },
+    { id: "intrusion", label: "Intrusion Detective", value: "1 ALERT", state: "warning" },
+    { id: "breach", label: "Breach Protocol", value: "STANDBY", state: "nominal" },
+    { id: "audit", label: "Last Audit", value: "OVERDUE", state: "critical" }
+
 ]
