@@ -2,6 +2,8 @@ import { Database, FileSearch, ShieldAlert, Lock } from "lucide-react";
 import StatCard from "@/components/StatCard";
 import { getDashboardStats, getRecentAnomalies } from "@/lib/stats";
 import RecentDiscoveries from "@/components/RecentDiscoveries";
+import StatusPanel from "@/components/StatusPanel";
+import { systemIndicators } from "@/lib/mock-data";
 
 export default function Home() {
   const stats = getDashboardStats();
@@ -35,7 +37,12 @@ export default function Home() {
           icon={Lock}
         />
       </div>
-      <RecentDiscoveries items={recent} />
+      <div className="mt-8 grid grid-cols-1 gap-6 xl:grid-cols-3">
+        <div className="min-w-0 xl:col-span-2">
+          <RecentDiscoveries items={recent} />
+        </div>
+        <StatusPanel items={systemIndicators} />
+      </div>
     </div>
   );
 }
