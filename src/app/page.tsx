@@ -5,9 +5,9 @@ import RecentDiscoveries from "@/components/RecentDiscoveries";
 import StatusPanel from "@/components/StatusPanel";
 import { systemIndicators } from "@/lib/mock-data";
 
-export default function Home() {
-  const stats = getDashboardStats();
-  const recent = getRecentAnomalies();
+export default async function Home() {
+  const stats = await getDashboardStats();
+  const recent = await getRecentAnomalies({ limit: 5 });
 
   return (
     <div className="p-6">
