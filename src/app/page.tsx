@@ -1,9 +1,11 @@
 import { Database, FileSearch, ShieldAlert, Lock } from "lucide-react";
 import StatCard from "@/components/StatCard";
-import { getDashboardStats } from "@/lib/stats";
+import { getDashboardStats, getRecentAnomalies } from "@/lib/stats";
+import { RecentDiscoveries } from "@/components/RecentDiscoveries"
 
 export default function Home() {
   const stats = getDashboardStats();
+  const recent = getRecentAnomalies();
 
   return (
     <div className="p-6">
@@ -33,6 +35,7 @@ export default function Home() {
           icon={Lock}
         />
       </div>
+      <RecentDiscoveries items={recent} />
     </div>
   );
 }
