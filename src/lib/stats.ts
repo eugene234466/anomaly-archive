@@ -14,3 +14,12 @@ return(
 )
 }
 
+export async function getRecentAnomalies({ limit = 5 }: { limit?: number }): Promise<Anomaly[]> {
+  const rows = await prisma.anomaly.findMany({
+    orderBy: { discoveredAt: "desc" },
+    take: limit
+  });
+
+  return (rows as Anomaly[]);
+}
+
