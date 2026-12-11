@@ -6,7 +6,7 @@ const  [total, activeInvestigations, criticalThreats, contained] = await Promise
   prisma.anomaly.count(),
   prisma.investigation.count({ where: { status: { not: "Closed" }}}),
   prisma.anomaly.count({ where : { threatLevel: "Critical" }}),
-  prisma.anomaly.count({ where: { containmentStatus: "Contained "}})
+  prisma.anomaly.count({ where: { containmentStatus: "Contained"}})
 ])
 
 return(
