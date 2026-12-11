@@ -17,6 +17,17 @@ export default function RecentDiscoveries({ items }: {items: Anomaly[] }){
                             <th className="px-4 py-3 font-normal">Discovered</th>
                         </tr>
                     </thead>
+                    <tbody>
+                        {items.map((anomaly) => (
+                            <tr key={anomaly.id} className="border-b border-charcoal-800 last:border-0 hover:bg-navy-800">
+                                <td className="px-4 font-mono text-alert-amber">{anomaly.id}</td>
+                                <td className="px-4 py-3">{anomaly.title}</td>
+                                <td className="px-4 py-3">
+                                    <Badge label={anomaly.threatLevel} className={threatStyles[anomaly.threatLevel]} />
+                                </td>
+                            </tr>
+                        ))}
+                    </tbody>
                 </table>
             </div>
         </section>
